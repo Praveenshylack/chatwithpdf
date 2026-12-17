@@ -3,3 +3,5 @@ streamlit
 chromadb
 groq
 pypdf
+sentence-transformers
+pysqlite3-binary; sys_platform == "linex"
