@@ -128,6 +128,19 @@ div[data-testid="stExpander"] {
     border-radius: 14px;
     padding: 15px;
 }
+/* Chat answer text color */
+
+[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"],
+[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"] p,
+[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"] li {
+
+    color: #1F2937 !important;
+
+    font-size: 16px;
+
+    line-height: 1.7;
+
+}
 
 /* Chat input */
 
